@@ -1,0 +1,5 @@
+we keep the STM32G071CBU6, swd debug header, ch340c as uart to usb. We keep the NAU88C10YG-T. We keep the onboard electret mic, connector for 40mm 8ohm 1w speaker, 3.5mm jack for audio out, 3.5mm jack with audio in, both with insertion detection.
+
+We keep 2x Lyrion Link sockets, we use a transistor or something solid state to have posibility to turn each module on / off with the MCU (led near each connector to show if its on or off). We keep socket / conection for the 128x64 I2C display (can use short cable to conect display in enclosure to PCB, we keep the 4 buttons up down ok back. PTT button (led in enclosure for PTT when pressed). We get rid of RGB led and 2 leds. We keep the TMP102 temp sensor, we do voltage sense with MCU adc. we get rid of LMS smart port and route out unused spare Serial interfaces and GPIO pins if we have them left. We keep the auto power path
+
+Write me a fresh readme with these changes and use the pretty formating and graph like the original
